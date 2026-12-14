@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenMirror • Azuline Dev</title>
+  <style>
+    :root {
+      --bg: #0f111a;
+      --card: #1a1d2b;
+      --border: #2b3045;
+      --text: #f5f7fa;
+      --muted: #9aa5b1;
+      --accent: #6c5ce7;
+      --accent-soft: #a288ff;
+    }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .hero img {
+      width: 112px;
+      height: 112px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0 0 8px; font-size: 36px; }
+    .tagline { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .primary { background: var(--accent); color: #fff; }
+    .secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 17px; color: var(--accent-soft); }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: var(--accent-soft); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <img src="logo.png" alt="OpenMirror Logo" />
+      <h1>OpenMirror</h1>
+      <p class="tagline">Ad-free, open-source, 100% local Wi-Fi screen mirroring for Roku TV.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/Azuline-Dev/openmirror/releases">Download Releases</a>
+        <a class="btn secondary" href="https://github.com/Azuline-Dev/openmirror">View Source on GitHub</a>
+        <a class="btn secondary" href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>⚡ Fast Screen (~200ms)</h3>
+        <p>Double-buffered local LAN frame mirroring built for instant scrolling, browsing, and showing apps on your TV.</p>
+      </div>
+      <div class="card">
+        <h3>🎬 Video + Audio (HLS)</h3>
+        <p>Hardware H.264 + AAC 48kHz via a pure-Kotlin MPEG-TS muxer for smooth 30fps playback with synced TV sound.</p>
+      </div>
+      <div class="card">
+        <h3>🔒 100% Local &amp; Open</h3>
+        <p>Zero ads, zero paywalls, zero external servers, zero analytics. Licensed under GNU GPLv3 by Azuline Dev.</p>
+      </div>
+    </div>
+
+    <footer>
+      <strong>Azuline Dev</strong> • <a href="privacy.html">Privacy Policy</a> • <a href="https://github.com/Azuline-Dev/openmirror">GitHub</a><br/>
+      Independent open-source project; not affiliated with or endorsed by Roku, Inc.
+    </footer>
+  </div>
+</body>
+</html>

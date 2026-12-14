@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+    <interface>
+        <field id="launchRequest" type="assocarray" alwaysNotify="true" onChange="onLaunchRequest" />
+        <field id="stopStream" type="boolean" alwaysNotify="true" onChange="onStopStream" />
+    </interface>
+
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+
+    <children>
+        <Rectangle
+            id="bgRect"
+            width="1920"
+            height="1080"
+            color="0x0F111AFF" />
+
+        <LayoutGroup
+            id="statusGroup"
+            translation="[960, 500]"
+            horizAlignment="center"
+            vertAlignment="center"
+            itemSpacings="[24]">
+            <Label
+                id="titleLabel"
+                text="OpenMirror Ready"
+                font="font:LargeBoldSystemFont"
+                color="0xF5F7FAFF"
+                horizAlign="center" />
+            <Label
+                id="statusLabel"
+                text="Open OpenMirror on your phone and tap Start Mirroring."
+                font="font:MediumSystemFont"
+                color="0x9AA5B1FF"
+                horizAlign="center" />
+        </LayoutGroup>
+
+        <Poster
+            id="fastPosterA"
+            width="1920"
+            height="1080"
+            loadDisplayMode="scaleToFit"
+            visible="false" />
+
+        <Poster
+            id="fastPosterB"
+            width="1920"
+            height="1080"
+            loadDisplayMode="scaleToFit"
+            visible="false" />
+
+        <Audio
+            id="fastAudio" />
+
+        <Video
+            id="mirrorVideo"
+            width="1920"
+            height="1080"
+            visible="false"
+            enableUI="false"
+            enableTrickPlay="false" />
+
+        <Timer
+            id="retryTimer"
+            repeat="false"
+            duration="1.5" />
+
+        <Timer
+            id="fastTimer"
+            repeat="false"
+            duration="0.06" />
+    </children>
+</component>

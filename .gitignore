@@ -1,0 +1,19 @@
+# Secrets & signing keys (NEVER commit)
+.github_token
+*.jks
+*.keystore
+keystore.properties
+
+# Build outputs & caches
+android-sender/app/build/
+android-sender/.gradle/
+android-sender/.kotlin/
+android-sender/build/
+*.apk
+*.aab
+*.zip
+test-hls/
+portal/
+__pycache__/
+*.pyc
+.DS_Store

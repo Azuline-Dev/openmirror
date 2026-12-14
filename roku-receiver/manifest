@@ -1,0 +1,11 @@
+title=OpenMirror
+major_version=1
+minor_version=1
+build_version=1
+rsg_version=1.3
+ui_resolutions=fhd
+mm_icon_focus_hd=pkg:/images/icon_focus_hd.png
+mm_icon_side_hd=pkg:/images/icon_side_hd.png
+splash_screen_fhd=pkg:/images/splash_fhd.png
+splash_color=#0F111A
+splash_min_time=0
