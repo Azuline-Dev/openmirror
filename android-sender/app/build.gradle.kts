@@ -16,7 +16,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.openmirror.roku"
+        applicationId = "dev.azuline.openmirror"
         minSdk = 29
         targetSdk = 36
         versionCode = 1

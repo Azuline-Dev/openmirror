@@ -1,0 +1,140 @@
+Language,App name,Short description,Full description
+en-US,OpenMirror: Cast for Roku TV,"Ad-free, open-source Wi-Fi screen mirroring for your Roku TV.","Mirror your Android screen directly to your Roku TV over your home Wi-Fi — completely free, open-source, and with zero banner ads or paywalls.
+
+OpenMirror is built for families who want a clean, reliable way to share photos, browse apps, or watch videos together on the big screen without subscriptions.
+
+TWO MIRRORING MODES
+• Fast Screen Mode (~200ms): Ultra-responsive frame mirroring for scrolling, browsing, and showing apps on your TV in real time, with optional TV audio.
+• Video + Audio Mode (HLS): Hardware H.264 video and 48kHz stereo audio for smooth 30fps playback with synced TV sound.
+
+DESIGNED FOR PRIVACY & SIMPLICITY
+• 100% Local Wi-Fi: Streams directly from your phone to your TV on your LAN. Nothing is recorded or sent to external servers.
+• Live Mode & Orientation Switching: Flip between portrait and landscape or switch modes mid-stream without reconnecting.
+• Auto-Discovery & Manual IP: Finds Roku TVs automatically, with manual IP support.
+• Open Source (GNU GPLv3): Maintained by Azuline Dev.
+
+Note: Requires the free OpenMirror receiver channel on your Roku TV (guide at https://azuline-dev.github.io/openmirror/). DRM-protected apps (banking, streaming) remain hidden by Android security.
+
+Disclaimer: OpenMirror is an independent open-source project by Azuline Dev and is not affiliated with or endorsed by Roku, Inc."
+pt-BR,OpenMirror: Espelhar na Roku,"Espelhamento de tela grátis, sem anúncios e código aberto para TV Roku.","Espelhe a tela do seu Android direto na sua TV Roku pelo Wi-Fi de casa — 100% grátis, código aberto e sem anúncios ou assinaturas.
+
+O OpenMirror foi feito para famílias que querem compartilhar fotos, navegar em aplicativos ou assistir a vídeos na TV sem pagar mensalidades.
+
+DOIS MODOS DE ESPELHAMENTO
+• Modo Tela Rápida (~200ms): Resposta quase instantânea para rolar páginas, mostrar aplicativos e navegar na TV em tempo real, com áudio na TV opcional.
+• Modo Vídeo + Áudio (HLS): Vídeo H.264 por hardware e áudio estéreo 48kHz para reprodução fluida a 30fps com som sincronizado na TV.
+
+PRIVACIDADE E SIMPLICIDADE
+• 100% Wi-Fi Local: A imagem e o som vão direto do celular para a TV na sua rede local. Nada é gravado ou enviado para servidores externos.
+• Troca ao Vivo e Rotação: Alterne entre retrato e paisagem ou troque de modo sem desconectar.
+• Busca Automática e IP Manual: Encontra sua TV Roku automaticamente, com opção de IP manual.
+• Código Aberto (GNU GPLv3): Mantido pela Azuline Dev.
+
+Observação: Requer o canal receptor gratuito OpenMirror na sua TV Roku (guia em https://azuline-dev.github.io/openmirror/). Conteúdos protegidos por DRM (bancos, apps de streaming) ficam ocultos automaticamente pela segurança do Android.
+
+Aviso: OpenMirror é um projeto independente de código aberto da Azuline Dev e não possui vínculo ou endosso da Roku, Inc."
+es-419,OpenMirror: Espejo para Roku,"Duplica tu pantalla en tu Roku TV por Wi-Fi: gratis, sin anuncios y libre.","Duplica la pantalla de tu Android directamente en tu Roku TV por Wi-Fi local — totalmente gratis, de código abierto y sin anuncios ni suscripciones.
+
+DOS MODOS DE TRANSMISIÓN
+• Modo Pantalla Rápida (~200ms): Respuesta casi instantánea para desplazarte, navegar y mostrar apps en la TV en tiempo real, con audio opcional en la TV.
+• Modo Video + Audio (HLS): Video H.264 por hardware y audio estéreo 48kHz para reproducción fluida a 30fps con sonido sincronizado.
+
+PRIVACIDAD Y SIMPLICIDAD
+• 100% Wi-Fi Local: Todo se transmite directo de tu teléfono a tu TV en tu red doméstica. Nada se graba ni se envía a servidores externos.
+• Cambio en Vivo y Rotación: Cambia entre vertical y horizontal o alterna modos sin desconectarte.
+• Código Abierto (GNU GPLv3): Mantenido por Azuline Dev.
+
+Nota: Requiere el canal receptor gratuito OpenMirror en tu Roku TV (guía en https://azuline-dev.github.io/openmirror/). El contenido con DRM permanece oculto por seguridad de Android.
+
+Aviso: OpenMirror es un proyecto independiente de código abierto de Azuline Dev y no está afiliado ni respaldado por Roku, Inc."
+es-ES,OpenMirror: Espejo para Roku,"Duplica tu pantalla en Roku TV por Wi-Fi: gratis, sin anuncios y abierto.","Duplica la pantalla de tu Android directamente en tu Roku TV a través del Wi-Fi de casa — gratis, de código abierto y sin anuncios ni pagos ocultos.
+
+DOS MODOS DE DUPLICACIÓN
+• Modo Pantalla Rápida (~200ms): Ideal para navegar y mostrar aplicaciones en tu TV casi al instante, con audio en la TV opcional.
+• Modo Vídeo + Audio (HLS): Vídeo H.264 por hardware y audio estéreo 48kHz para una reproducción fluida a 30fps con sonido sincronizado.
+
+PRIVACIDAD TOTAL
+• 100% Red Local: Tu pantalla y audio viajan directamente del móvil al televisor sin pasar por servidores externos.
+• Código Abierto (GNU GPLv3): Desarrollado por Azuline Dev.
+
+Nota: Requiere el canal receptor gratuito OpenMirror en tu Roku TV (guía en https://azuline-dev.github.io/openmirror/). Las apps con protección DRM se ocultan automáticamente por Android.
+
+Aviso: Proyecto independiente de Azuline Dev; no afiliado ni respaldado por Roku, Inc."
+fr-FR,OpenMirror: Miroir Roku TV,"Partage d'écran Wi-Fi gratuit, sans pub et open-source pour Roku TV.","Diffusez l'écran de votre Android sur votre Roku TV via votre Wi-Fi local — 100% gratuit, open-source, sans publicité ni abonnement.
+
+DEUX MODES DE DIFFUSION
+• Mode Écran Rapide (~200ms) : Affichage quasi instantané pour parcourir vos applications et photos en temps réel, avec audio TV en option.
+• Mode Vidéo + Audio (HLS) : Vidéo H.264 matérielle et audio stéréo 48kHz pour une lecture fluide à 30 ips avec son synchronisé.
+
+CONFIDENTIALITÉ & SIMPLICITÉ
+• 100% Réseau Local : Aucune donnée ne quitte votre Wi-Fi domestique.
+• Open Source (GNU GPLv3) : Développé par Azuline Dev.
+
+Remarque : Nécessite la chaîne réceptrice gratuite OpenMirror sur Roku TV (guide : https://azuline-dev.github.io/openmirror/). Le contenu protégé par DRM est masqué par Android.
+
+Avertissement : Projet indépendant d'Azuline Dev, non affilié à Roku, Inc."
+de-DE,OpenMirror: Cast für Roku TV,Werbefreies Open-Source-WLAN-Spiegeln für deinen Roku TV.,"Spiegele deinen Android-Bildschirm direkt über dein Heim-WLAN auf deinen Roku TV — komplett kostenlos, Open Source und ohne Werbung oder Abos.
+
+ZWEI MODI
+• Schnellmodus (~200ms): Verzögerungsarmes Spiegeln zum Scrollen und Zeigen von Apps in Echtzeit, optional mit TV-Ton.
+• Video + Audio (HLS): Hardware-H.264 und 48kHz Stereo-Audio für flüssige 30fps-Wiedergabe mit synchronem Ton.
+
+DATENSCHUTZ
+• 100% Lokales WLAN: Keine externen Server, kein Tracking, keine Aufzeichnung.
+• Open Source (GNU GPLv3) von Azuline Dev.
+
+Hinweis: Benötigt den kostenlosen OpenMirror-Empfänger auf deinem Roku TV (Anleitung: https://azuline-dev.github.io/openmirror/). DRM-geschützte Inhalte werden von Android automatisch ausgeblendet.
+
+Haftungsausschluss: Unabhängiges Open-Source-Projekt von Azuline Dev, nicht mit Roku, Inc. verbunden."
+it-IT,OpenMirror: Cast per Roku TV,"Mirroring Wi-Fi gratuito, senza pubblicità e open-source per Roku TV.","Trasmetti lo schermo del tuo Android direttamente sulla tua Roku TV tramite Wi-Fi locale — gratuito, open-source, senza pubblicità né abbonamenti.
+
+DUE MODALITÀ
+• Modalità Schermo Rapido (~200ms): Mirroring quasi istantaneo per scorrere e mostrare app in tempo reale, con audio TV opzionale.
+• Modalità Video + Audio (HLS): Video H.264 hardware e audio stereo 48kHz per una riproduzione fluida a 30fps con audio sincronizzato.
+
+PRIVACY E SEMPLICITÀ
+• 100% Wi-Fi Locale: Nessun server esterno, nessuna telemetria.
+• Open Source (GNU GPLv3) a cura di Azuline Dev.
+
+Nota: Richiede il canale ricevitore gratuito OpenMirror su Roku TV (guida: https://azuline-dev.github.io/openmirror/). I contenuti DRM sono oscurati automaticamente da Android.
+
+Avviso: Progetto indipendente di Azuline Dev, non affiliato a Roku, Inc."
+ja-JP,OpenMirror: Roku TVミラーリング,広告なし・オープンソースのローカルWi-Fi Roku TV画面ミラーリング。,"Androidの画面を自宅のWi-Fi経由でRoku TVへ直接ミラーリング。完全無料・オープンソースで、広告やサブスクリプションは一切ありません。
+
+2つのミラーリングモード
+• 高速画面モード（約200ms）：スクロールやアプリ操作をリアルタイムに表示。TV音声出力はオプションで切替可能。
+• 動画＋音声モード（HLS）：ハードウェアH.264と48kHzステレオ音声による滑らかな30fps再生。
+
+プライバシー重視
+• 100%ローカルWi-Fi：外部サーバーへの送信・収集は一切行いません。
+• オープンソース（GNU GPLv3）：Azuline Devによる開発。
+
+※ Roku TV側に無料のOpenMirror受信チャンネルが必要です（手順：https://azuline-dev.github.io/openmirror/）。DRM保護コンテンツはAndroidの仕様により非表示になります。
+
+免責事項：OpenMirrorはAzuline Devの独立したオープンソースプロジェクトであり、Roku, Inc.とは無関係です。"
+ko-KR,OpenMirror: Roku TV 미러링,광고 없는 오픈소스 로컬 Wi-Fi Roku TV 화면 미러링.,"Android 화면을 집 Wi-Fi로 Roku TV에 바로 미러링하세요. 광고나 구독 없이 완전 무료 오픈소스로 제공됩니다.
+
+두 가지 미러링 모드
+• 빠른 화면 모드 (~200ms): 스크롤과 앱 화면을 실시간에 가깝게 표시하며 TV 오디오를 선택할 수 있습니다.
+• 비디오 + 오디오 모드 (HLS): 하드웨어 H.264 및 48kHz 스테레오 오디오로 부드러운 30fps 재생을 제공합니다.
+
+개인정보 보호
+• 100% 로컬 Wi-Fi: 외부 서버 전송이나 데이터 수집이 전혀 없습니다.
+• 오픈소스 (GNU GPLv3): Azuline Dev 제작.
+
+참고: Roku TV에 무료 OpenMirror 수신 채널이 필요합니다(안내: https://azuline-dev.github.io/openmirror/). DRM 보호 앱은 Android 보안 정책상 표시되지 않습니다.
+
+면책 조항: OpenMirror는 Azuline Dev의 독립 오픈소스 프로젝트이며 Roku, Inc.와 제휴되어 있지 않습니다."
+ar,OpenMirror: بث لـ Roku TV,عكس شاشة مجاني ومفتوح المصدر بدون إعلانات لتلفزيون Roku عبر Wi-Fi.,"اعكس شاشة Android مباشرة إلى تلفزيون Roku عبر شبكة Wi-Fi المنزلية — مجاني بالكامل، مفتوح المصدر، وبدون أي إعلانات أو اشتراكات.
+
+وضعان للبث
+• وضع الشاشة السريع (~200ms): استجابة فورية لتصفح التطبيقات والصور مع خيار صوت التلفزيون.
+• وضع الفيديو والصوت (HLS): فيديو H.264 وصوت ستيريو 48kHz لتشغيل سلس بسرعة 30 إطاراً في الثانية مع صوت متزامن.
+
+خصوصية كاملة
+• 100% عبر الشبكة المحلية: لا يتم تسجيل أو إرسال أي بيانات إلى خوادم خارجية.
+• مفتوح المصدر (GNU GPLv3) من تطوير Azuline Dev.
+
+ملاحظة: يتطلب قناة الاستقبال المجانية OpenMirror على تلفزيون Roku (الدليل: https://azuline-dev.github.io/openmirror/). يتم إخفاء المحتوى المحمي بـ DRM تلقائياً بواسطة Android.
+
+إخلاء مسؤولية: مشروع مستقل مفتوح المصدر من Azuline Dev ولا يتبع شركة Roku, Inc."

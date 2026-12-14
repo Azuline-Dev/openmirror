@@ -39,6 +39,12 @@ class HlsServer(private val port: Int = 8765) {
     private data class AudioClient(val out: OutputStream, val done: CountDownLatch = CountDownLatch(1))
     private val audioClients = CopyOnWriteArrayList<AudioClient>()
 
+    enum class LinkQuality { EXCELLENT, FAIR, CONGESTED }
+    @Volatile var onLinkQualityChanged: ((LinkQuality, Long) -> Unit)? = null
+    @Volatile private var emaWriteMs: Double = 15.0
+    @Volatile private var lastReportedQuality: LinkQuality = LinkQuality.EXCELLENT
+    @Volatile private var lastQualityReportNs: Long = 0L
+
     fun start(): Int {
         if (running.getAndSet(true)) return serverSocket?.localPort ?: port
         val ss = try {
@@ -251,9 +257,29 @@ class HlsServer(private val port: Int = 8765) {
                 "Cache-Control: no-cache, no-store\r\n" +
                 "Content-Length: ${body.size}\r\n" +
                 "Connection: close\r\n\r\n"
+        val t0 = System.nanoTime()
         out.write(header.toByteArray(Charsets.US_ASCII))
         if (!isHead) out.write(body)
         out.flush()
+        if (!isHead && body.size >= 8192) {
+            val ms = (System.nanoTime() - t0) / 1_000_000.0
+            recordTransferLatency(ms)
+        }
+    }
+
+    private fun recordTransferLatency(ms: Double) {
+        emaWriteMs = emaWriteMs * 0.75 + ms * 0.25
+        val q = when {
+            emaWriteMs < 45.0 -> LinkQuality.EXCELLENT
+            emaWriteMs < 110.0 -> LinkQuality.FAIR
+            else -> LinkQuality.CONGESTED
+        }
+        val now = System.nanoTime()
+        if (q != lastReportedQuality || (now - lastQualityReportNs) > 3_000_000_000L) {
+            lastReportedQuality = q
+            lastQualityReportNs = now
+            onLinkQualityChanged?.invoke(q, emaWriteMs.toLong())
+        }
     }
 
     fun clearStreamState() {

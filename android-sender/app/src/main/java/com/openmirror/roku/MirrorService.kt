@@ -93,6 +93,9 @@ class MirrorService : Service() {
     private var imageReader: ImageReader? = null
     private var imageThread: HandlerThread? = null
     private var lastJpegNs: Long = 0L
+    @Volatile private var fastFrameIntervalNs: Long = 33_000_000L
+    @Volatile private var fastJpegQuality: Int = 60
+    @Volatile private var currentHlsBitrate: Int = 2_000_000
     private var hlsServer: HlsServer? = null
     private var multicastLock: WifiManager.MulticastLock? = null
     private var wifiLock: WifiManager.WifiLock? = null
@@ -224,6 +227,9 @@ class MirrorService : Service() {
         val server = HlsServer(8765)
         val port = server.start()
         server.updateDimensions(width, height)
+        server.onLinkQualityChanged = { quality, avgMs ->
+            adaptToNetworkQuality(quality, avgMs)
+        }
         serverPort = port
         hlsServer = server
 
@@ -339,6 +345,52 @@ class MirrorService : Service() {
         dm.registerDisplayListener(listener, Handler(Looper.getMainLooper()))
     }
 
+    private fun adaptToNetworkQuality(quality: HlsServer.LinkQuality, avgMs: Long) {
+        if (!isStreaming.get()) return
+        when (quality) {
+            HlsServer.LinkQuality.EXCELLENT -> {
+                fastFrameIntervalNs = 33_000_000L // ~30 fps
+                fastJpegQuality = 60
+                updateHlsBitrate(2_000_000)
+                if (launchedRoku) {
+                    val tag = if (mirrorMode == MODE_FAST) "Fast Mode" else "Video+Audio"
+                    broadcastState(true, "$tag • Wi-Fi: Great (${avgMs}ms)")
+                }
+            }
+            HlsServer.LinkQuality.FAIR -> {
+                fastFrameIntervalNs = 50_000_000L // ~20 fps
+                fastJpegQuality = 48
+                updateHlsBitrate(1_250_000)
+                if (launchedRoku) {
+                    val tag = if (mirrorMode == MODE_FAST) "Fast Mode" else "Video+Audio"
+                    broadcastState(true, "$tag • Wi-Fi: Fair — auto-tuned (${avgMs}ms)")
+                }
+            }
+            HlsServer.LinkQuality.CONGESTED -> {
+                fastFrameIntervalNs = 83_000_000L // ~12 fps
+                fastJpegQuality = 36
+                updateHlsBitrate(750_000)
+                if (launchedRoku) {
+                    val tag = if (mirrorMode == MODE_FAST) "Fast Mode" else "Video+Audio"
+                    broadcastState(true, "$tag • Wi-Fi lag detected — smoothing (${avgMs}ms)")
+                }
+            }
+        }
+    }
+
+    private fun updateHlsBitrate(targetBitrate: Int) {
+        if (mirrorMode != MODE_HLS || currentHlsBitrate == targetBitrate) return
+        currentHlsBitrate = targetBitrate
+        val b = Bundle().apply {
+            putInt(MediaCodec.PARAMETER_KEY_VIDEO_BITRATE, targetBitrate)
+        }
+        try {
+            videoEncoder?.setParameters(b)
+            Log.i(TAG, "Adaptive bitrate -> ${targetBitrate / 1000} kbps")
+        } catch (_: Exception) {
+        }
+    }
+
     private fun createFastImageReader(
         width: Int,
         height: Int,
@@ -354,8 +406,8 @@ class MirrorService : Service() {
             val img = try { r.acquireLatestImage() } catch (_: Exception) { null } ?: return@setOnImageAvailableListener
             try {
                 val now = System.nanoTime()
-                // Up to ~30 fps (33ms interval) with reusable Bitmap to avoid GC stutter
-                if (now - lastJpegNs < 33_000_000L && server.hasJpegFrame()) return@setOnImageAvailableListener
+                // Adaptive frame interval (30fps -> 20fps -> 12fps) based on live LAN latency
+                if (now - lastJpegNs < fastFrameIntervalNs && server.hasJpegFrame()) return@setOnImageAvailableListener
                 lastJpegNs = now
 
                 val plane = img.planes[0]
@@ -372,7 +424,7 @@ class MirrorService : Service() {
                 bmp.copyPixelsFromBuffer(buffer)
                 val toEncode = if (bmpWidth > width) Bitmap.createBitmap(bmp, 0, 0, width, height) else bmp
                 baos.reset()
-                toEncode.compress(Bitmap.CompressFormat.JPEG, 58, baos)
+                toEncode.compress(Bitmap.CompressFormat.JPEG, fastJpegQuality, baos)
                 server.updateJpegFrame(baos.toByteArray())
                 if (toEncode !== bmp) toEncode.recycle()
 

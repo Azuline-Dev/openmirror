@@ -12,6 +12,7 @@ android-sender/build/
 *.apk
 *.aab
 *.zip
+*.mp4
 test-hls/
 portal/
 __pycache__/
